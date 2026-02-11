@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tuyển tập trong sương</title>
+<style>
+body{
+  margin:0;
+  background:black;
+  color:#eee;
+  font-family:"Times New Roman", serif;
+  overflow-x:hidden;
+}
+
+/* SAO + MƯA */
+.star, .rain{
+  position:fixed;
+  top:-10px;
+  width:2px;
+  height:2px;
+  background:white;
+  animation:fall linear infinite;
+  opacity:0.8;
+  z-index:-1;
+}
+.rain{
+  width:1px;
+  height:20px;
+  background:rgba(255,255,255,0.4);
+}
+
+@keyframes fall{
+  to{transform:translateY(120vh);}
+}
+
+/* KHUNG CHUNG */
+.poem{
+  width:70%;
+  margin:140px auto;
+  padding:50px;
+  border-radius:25px;
+  opacity:0;
+  transform:translateY(80px);
+  transition:1.5s ease;
+  cursor:pointer;
+  backdrop-filter:blur(8px);
+}
+
+.poem.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.title{
+  font-size:28px;
+  text-align:center;
+  margin-bottom:20px;
+  letter-spacing:2px;
+}
+
+.content{
+  max-height:0;
+  overflow:hidden;
+  transition:1.5s ease;
+  white-space:pre-line;
+  line-height:1.9;
+}
+
+.poem.open .content{max-height:6000px;}
+
+/* MỖI BÀI 1 KHUNG */
+.p0{border:1px solid #4fa3ff; box-shadow:0 0 60px #1e3c72;}
+.p1{border:1px solid #ffb7d5; box-shadow:0 0 60px #ff5f9e;}
+.p2{border:1px solid #7affb0; box-shadow:0 0 60px #00ff88;}
+.p3{border:1px solid #ffe066; box-shadow:0 0 60px #ffcc00;}
+.p4{border:1px solid #ff6666; box-shadow:0 0 60px #ff0000;}
+.p5{border:1px solid #b388ff; box-shadow:0 0 60px #6a00ff;}
+
+.poem.open{
+  box-shadow:0 0 120px rgba(255,255,255,0.6);
+}
+</style>
+</head>
+<body>
+
+<!-- 6 KHUNG -->
+<div class="poem p0"><div class="title">0. Cái kết của kẻ tội đồ</div><div class="content">đáy đại dương thăm thẳm
+nước biển cứ ồ ạt
+thêm đàn cá mới vào 
+tay sóng luôn vươn cao
+cớ sao cái thăm thẳm đấy 
+cũng chẳng vươn tới được?
+là do nó ngu muội, hay tuyệt vời
+hổ hóa nai, nai hóa hổ
+mắt xanh nhìn trời
+dêm dài thăm thẳm 
+lại buồn u uẩn
+đàn cá mới lại được thêm vào
+rồi đàn cá cũ lại tiếp tục bơi đi
+khó hiểu! khó hiểu! Ồ núi lửa!
+ùng ục! ùng ục! lay động cả đất trời
+đàn cá! đàn cá! cũng khó hiểu!
+bùm bùm! bùm bùm! hóa "tro tàn"!
+rảnh hơi quá đi ha ha ha
+ từ tro tàn lại tiếp tục
+chìm xuống đáy đại dương
+Thăm thẳm. </div></div>
+<div class="poem p1"><div class="title">1. Đêm dài sao không ngủ?</div><div class="content">1.
+Nỗi buồn gõ cửa đúng mười một giờ,
+nó nói nó lại đến rồi đây
+Tôi nhắm mắt đưa nó con suối hồng
+bảo: "đi đi, đừng đến tìm tôi nữa".
+
+Nó hỏi đường ra khỏi vùng chiêm bao,
+tôi chỉ thẳng về phía  giấc mơ
+nằm thoi thóp  trên cân thiên lí
+nó cũng tin, và cũng đi theo, 
+không một lời oán trách, kêu ca.
+
+Trước khi đi, nó trả lại tôi
+một chiếc bóng đã dùng mòn.
+Tôi mặc thử, thấy hơi rộng,
+vì bên trong không còn ai.
+</div></div>
+<div class="poem p2"><div class="title">2. Bởi vườn hoa "không xác định"</div><div class="content">2. Bởi vườn hoa 'không xác định' 
+Một vườn hoa do chính tay tôi gieo trồng
+Đêm đêm không ngủ, chỉ để tưới nước cho nó
+Nó thích nghe chuyện đó đây, mai đó
+Tôi lại...
+Tôi thử kể buồn bằng một câu chuyện,
+nó nghe thì lại thành đùa.
+Tôi thử im lặng,
+nó lại lên tiếng, bảo tôi lạnh lùng.
+Tôi tức giận đập vỡ nó,
+nó lại bảo tôi vô cảm, dửng dưng.
+Tôi òa lên khóc vì nó,
+nó vô cảm nói tôi mít ướt.
+Và khi tôi cố gắng dâng lên sự mệt mỏi.
+nó lại vui vẻ, phát triển không ngừng
+nuốt chửng lấy cả ánh mắt trời.
+
+Một vườn hoa tuyệt đẹp
+Lặng lẽ do tôi trồng
+Một vườn hoa lan tỏa
+Những điều tôi đang muốn sửa.
+
+</div></div>
+<div class="poem p3"><div class="title">3. Tôi muốn ngủ thật êm!</div><div class="content">3. Tôi muốn ngủ thật êm!
+Con mèo lủng lẵng lủng lơ
+"Ai cho mi ngủ? Dậy còn đi chơi!"
+...
+Tôi nghe theo tiếng con mèo
+Chạy vào nơi có ánh đèn rọi qua
+Ôi chao! Thú nhìn thật hay!
+Cầm ngay cây bút, tự mình họa mây
+
+Mèo ta khoái chí! Cười hoài!
+Tôi họa thêm nữa
+Con mèo đang bay!
+Một không gian ồn nhất trời!
+Một không gian chỉ có mèo và tôi~
+
+Khi trời chỉ còn lại mây
+Tôi như công chúa,
+chạy về nhà ngay.
+
+Một đêm ngủ cùng bầy mèo
+Sáng ra mở mắt,
+chẳng còn thấy ai.
+
+</div></div>
+<div class="poem p4"><div class="title">4. Mua</div><div class="content">4. Mua 
+Người ta trồng nắng thành hàng thẳng,
+bán lẻ từng bó cho tương lai.
+Tôi mua một ít, mang về gối,
+thấy đêm dài hơn lúc chưa mua.
+
+Có con cá vàng bơi trong không khí,
+mắt nó tròn như một lời xin.
+Tôi thả tay ra — nước không có,
+chỉ có bầu trời chết dần bên trong.
+
+Cuối cùng tôi cười như họ bảo,
+răng trắng, tim thì rỉ máu đen.
+Trên quảng cáo, đời ghi: "Hạnh phúc",
+goặc đơn nhỏ: (không kèm linh hồn).
+</div></div>
+<div class="poem p5"><div class="title">5. Đau lòng</div><div class="content">Tôi vẫn gọi họ là người tử tế,
+dù tiếng họ rơi bên tai tôi.
+Như gió bay qua dải lụa mỏng,
+không đau da, chỉ lạnh đến xương.
+
+Tôi biết tôi đã sai trước họ
+nên đành hạ mình để họ được vui
+Nhưng cái vui đó chẳng giúp gì cả
+chỉ tôi biết mình đang học cách im lặng cho đúng vai.
+
+Có những lời khen tôi dành cho họ
+là những chiếc áo khoác mùa đông — tôi thích nhất
+tôi khoác cho họ trước,
+rồi đứng trần trong gió bão.
+
+Tôi không ghét, cũng chẳng còn tin,
+chỉ đứng giữa hai bờ rất nhỏ:
+một bên hoa hồng đầy gai nhọn
+một bên đại dương sâu thăm thẳm
+
+Trái tim tôi 
+Giờ đây trống rỗng
+Thật thiếu sót
+Mà chẳng hiểu do đâu?
+
+Nếu một ngày họ hỏi tôi: "Đã đổi chưa?"
+tôi sẽ nói: "Không, vẫn như cũ."
+Vì có những nỗi buồn
+nếu sự tồn tại của nó còn chưa được biết đến 
+thì chẳng cớ gì để nó được phép nhìn vào tranh đời sống động.
+
+</div></div>
+
+<script>
+/* TẠO SAO + MƯA */
+for(let i=0;i<120;i++){
+  let s=document.createElement("div");
+  s.className="star";
+  s.style.left=Math.random()*100+"vw";
+  s.style.animationDuration=3+Math.random()*5+"s";
+  document.body.appendChild(s);
+}
+for(let i=0;i<80;i++){
+  let r=document.createElement("div");
+  r.className="rain";
+  r.style.left=Math.random()*100+"vw";
+  r.style.animationDuration=2+Math.random()*3+"s";
+  document.body.appendChild(r);
+}
+
+/* SCROLL HIỆN */
+const poems=document.querySelectorAll(".poem");
+window.addEventListener("scroll",()=>{
+  poems.forEach(p=>{
+    if(p.getBoundingClientRect().top < window.innerHeight*0.8){
+      p.classList.add("show");
+    }
+  });
+});
+
+/* CLICK MỞ */
+poems.forEach(p=>{
+  p.onclick=()=>p.classList.toggle("open");
+});
+</script>
+</body>
+</html>
